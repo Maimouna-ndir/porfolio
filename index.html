@@ -1,0 +1,110 @@
+DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Maïmouna Ndir</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --blue: #3b66ad; --bg: #f4f7f9; --dark: #2c3e50; --radius: 24px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: var(--bg); color: var(--dark); padding: 20px; line-height: 1.5; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { background: var(--blue); color: #fff; padding: 8px 12px; border-radius: 10px; font-weight: 700; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav a { text-decoration: none; color: var(--dark); font-size: 14px; font-weight: 600; }
+
+        .hero { background: #fff; border-radius: var(--radius); padding: 50px; display: flex; align-items: center; gap: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-bottom: 40px; }
+        .hero-content { flex: 1.2; }
+        h1 { font-size: 32px; margin: 15px 0; line-height: 1.1; font-weight: 800; }
+        .hero-desc { color: #7f8c8d; margin-bottom: 25px; font-size: 14px; }
+        
+        .hero-image { flex: 0.8; position: relative; }
+        .hero-image img { width: 100%; border-radius: var(--radius); object-fit: cover; aspect-ratio: 4/5; box-shadow: 0 10px 25px rgba(0,0,0,0.1); display: block; }
+        .tag { position: absolute; top: 20px; left: -15px; background: #fff; padding: 10px 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); font-weight: 700; font-size: 13px; z-index: 5; }
+
+        .section-title { text-align: center; background: #fff; width: fit-content; margin: 40px auto 20px; padding: 10px 25px; border-radius: 12px; font-weight: 700; font-size: 14px; }
+
+        /* Grille À propos */
+        .grid-about { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .card { background: #fff; padding: 25px; border-radius: var(--radius); box-shadow: 0 5px 15px rgba(0,0,0,0.02); }
+        .card h3 { margin-bottom: 10px; font-size: 16px; }
+        .card p { font-size: 13px; color: #7f8c8d; }
+
+        /* Grille Projets */
+        .grid-projets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .project-card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .project-card img { width: 100%; height: 150px; object-fit: cover; background: #eee; }
+        .p-info { padding: 15px; }
+        .p-info h4 { font-size: 15px; margin-bottom: 5px; }
+        .p-info p { font-size: 12px; color: #7f8c8d; }
+
+        /* Profil Stats */
+        .grid-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+        .stat-card { background: #fff; padding: 15px; border-radius: 15px; text-align: center; }
+        .stat-card strong { display: block; font-size: 18px; color: var(--blue); }
+        .stat-card span { font-size: 11px; color: #7f8c8d; }
+
+        .contact { background: #2b5292; color: #fff; border-radius: var(--radius); padding: 50px; text-align: center; margin-top: 50px; }
+        .btn { padding: 12px 24px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 14px; display: inline-block; margin: 5px; }
+        .btn-blue { background: var(--blue); color: #fff; }
+        .btn-white { background: #fff; color: var(--dark); }
+
+        @media (max-width: 768px) { .hero, .grid-about, .grid-projets, .grid-stats { grid-template-columns: 1fr; flex-direction: column; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <div class="logo">MN</div>
+        <ul><li><a href="#">Accueil</a></li><li><a href="#">Projets</a></li><li><a href="#">Contact</a></li></ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Construire mon parcours avec passion et créativité</h1>
+            <p class="hero-desc">Bonjour, je suis <strong>Maïmouna Ndir</strong>, étudiante passionnée par le numérique, l'apprentissage et la création d'interfaces.</p>
+            <a href="#" class="btn btn-blue">Voir mes projets</a>
+            <a href="#" class="btn btn-white">Me contacter</a>
+        </div>
+        <div class="hero-image">
+            <div class="tag">Créativité 🎨</div>
+            <img src="ma-photo.png" alt="Maïmouna Ndir">
+        </div>
+    </section>
+
+    <div class="section-title">À propos de moi</div>
+    <div class="grid-about">
+        <div class="card"><h3>Mon parcours</h3><p>Je suis une étudiante curieuse et motivée par les outils numériques.</p></div>
+        <div class="card"><h3>Mes objectifs</h3><p>Développer un profil solide alliant design et technique.</p></div>
+        <div class="card"><h3>Mes qualités</h3><p>Organisée, persévérante et attentive aux détails.</p></div>
+        <div class="card"><h3>Recherche</h3><p>Des opportunités d'apprentissage et de collaborations.</p></div>
+    </div>
+
+    <div class="section-title">Mes projets</div>
+    <div class="grid-projets">
+        <div class="project-card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="P1"><div class="p-info"><h4>Site Vitrine</h4><p>Design épuré.</p></div></div>
+        <div class="project-card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400" alt="P2"><div class="p-info"><h4>Interface Web</h4><p>Expérience utilisateur.</p></div></div>
+        <div class="project-card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400" alt="P3"><div class="p-info"><h4>Code JS</h4><p>Interactivité.</p></div></div>
+    </div>
+
+    <div class="section-title">Mon profil</div>
+    <div class="grid-stats">
+        <div class="stat-card"><strong>2026</strong><span>Année en cours</span></div>
+        <div class="stat-card"><strong>5+</strong><span>Projets</span></div>
+        <div class="stat-card"><strong>100%</strong><span>Motivation</span></div>
+        <div class="stat-card"><strong>UI</strong><span>Design</span></div>
+    </div>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>N'hésitez pas à me contacter pour discuter de projets.</p>
+        <a href="#" class="btn btn-white" style="opacity: 0.9">Envoyer un email</a>
+        <a href="#" class="btn btn-white">Télécharger mon CV</a>
+    </section>
+</div>
+
+</body>
+</html>
